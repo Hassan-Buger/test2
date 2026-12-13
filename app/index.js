@@ -4,11 +4,11 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import MenuCard from "../components/MenuCard";
 
 const menu = [
-  { id: "1", name: "Cappuccino", price: 180, details: "Espresso with steamed milk" },
-  { id: "2", name: "Chicken Sandwich", price: 350 },
-  { id: "3", name: "Veg Burger", price: 220, details: "Crispy patty with fresh salad" },
-  { id: "4", name: "Fresh Juice", price: 150 },
-  { id: "5", name: "Chocolate Muffin", price: 120, details: "Baked daily in-house" },
+  { id: "1", name: "Karak Chai", price: 220, details: "Strong spiced tea with milk" },
+  { id: "2", name: "Anda Paratha Wrap", price: 280 },
+  { id: "3", name: "Iced Spanish Latte", price: 450, details: "Chilled espresso with condensed milk" },
+  { id: "4", name: "Loaded Tikka Fries", price: 390 },
+  { id: "5", name: "Nutella Malai Bun", price: 320, details: "Warm bun with cream and Nutella" },
 ];
 
 export default function MenuScreen() {
@@ -28,7 +28,7 @@ export default function MenuScreen() {
   return (
     <SafeAreaView style={styles.screen}>
       <View style={styles.container}>
-        <Text style={styles.title}>Campus Brew Cafe</Text>
+        <Text style={styles.title}>Final Bucks</Text>
         <Text style={styles.countText}>{menu.length} items on the menu</Text>
 
         <FlatList

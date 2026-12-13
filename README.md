@@ -1,4 +1,4 @@
-# Campus Brew Cafe (CSI-513 Assignment 1)
+# Final Bucks (CSI-513 Assignment 1)
 
 A simple Expo Router app for a campus cafe menu. Students can browse items, tap to add them to an order, see the running item count and total, or clear the order.
 
